@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sổ S2 HKD - Thông tư 152/2025/TT-BTC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-title">Sổ S2 HKD</div>
+        <div class="brand-subtitle">Hệ thống quản lý hộ kinh doanh đa hồ sơ</div>
+      </div>
+
+      <div class="profile-section no-print">
+        <div class="profile-current">
+          <label for="profileSelect">Hộ đang chọn:</label>
+          <select id="profileSelect"></select>
+        </div>
+        <button id="manageProfilesBtn" class="btn btn-secondary btn-small">Quản lý hồ sơ</button>
+      </div>
+
+      <div class="header-actions no-print">
+        <button id="printBtn" class="btn">In / Lưu PDF</button>
+      </div>
+    </header>
+
+    <section class="panel no-print">
+      <div class="panel-header">
+        <h2>Thông tin chung</h2>
+        <div class="panel-actions">
+          <button id="exportExcelBtn" class="btn btn-secondary">Xuất Excel</button>
+        </div>
+      </div>
+      <div class="field-grid">
+        <label>
+          Hộ, cá nhân kinh doanh
+          <input type="text" id="field-businessName" placeholder="Ví dụ: Nguyễn Văn A" />
+        </label>
+        <label>
+          Địa chỉ
+          <input type="text" id="field-address" placeholder="Ví dụ: 12 Nguyễn Huệ, Q1, TP.HCM" />
+        </label>
+        <label>
+          Mã số thuế
+          <input type="text" id="field-taxId" placeholder="Ví dụ: 0123456789" />
+        </label>
+        <label>
+          Địa điểm kinh doanh
+          <input type="text" id="field-location" placeholder="Ví dụ: Cửa hàng số 01" />
+        </label>
+        <label>
+          Kỳ kê khai
+          <input type="text" id="field-period" placeholder="Ví dụ: Tháng 01/2026" />
+        </label>
+        <label>
+          Đơn vị tính
+          <input type="text" id="field-unit" placeholder="Ví dụ: Đồng" />
+        </label>
+      </div>
+    </section>
+
+    <section class="panel no-print filter-panel">
+      <h2>Bộ lọc & Tìm kiếm</h2>
+      <div class="filter-grid">
+        <label>
+          Tìm kiếm nhanh
+          <input type="text" id="filter-search" placeholder="Số hiệu, diễn giải..." />
+        </label>
+        <label>
+          Từ ngày
+          <input type="date" id="filter-dateFrom" />
+        </label>
+        <label>
+          Đến ngày
+          <input type="date" id="filter-dateTo" />
+        </label>
+      </div>
+    </section>
+
+    <nav class="tab-bar no-print" id="tabBar"></nav>
+
+    <main id="formContainer"></main>
+  </div>
+
+  <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
